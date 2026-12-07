@@ -1,0 +1,30 @@
+{
+  "name": "smarthome-iot-system",
+  "version": "1.0.0",
+  "description": "EDITH Home (Embedded Device Intelligence & Technology Hub) — Full-Stack IoT Smart Home Automation System with React, Node.js, Express, MongoDB, MQTT, and ESP32",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test",
+    "start:backend": "npm --prefix backend start",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  },
+  "keywords": [
+    "iot",
+    "smarthome",
+    "esp32",
+    "mqtt",
+    "react",
+    "nodejs",
+    "mongodb",
+    "socketio",
+    "ir-learning",
+    "tailwindcss"
+  ],
+  "author": "EdithHome Team",
+  "license": "MIT"
+}
